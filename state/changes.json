@@ -2,17 +2,6 @@
  {
   "ai": null,
   "hot": [
-   "kayıt"
-  ],
-  "new_links": [],
-  "page": "Haber Arşivi",
-  "snippet": "➖ 2026801 kayıt2025790 kayıt2024546 kayıt2023610 kayıt2022713 kayıt2021745 kayıt2020748 kayıt2019960 kayıt20181030 kayıt20171759 kayıt20161599 kayıt20151038 kayıt2014656 kayıt2013853 kayıt2012785 kayıt2011651 kayıt2010529 kayıt2009438 kayıt2008543 kayıt2007525 kayıt2006507 kayıt2005276 kayıt19931 kayıt19922 kayıt19541 kayıt\n➕ 2026802 kayıt2025790 kayıt2024546 kayıt2023610 kayıt2022713 kayıt2021745 kayıt2020748 kayıt2019960 kayıt20181030 kayıt20171759 kayıt20161599 kayıt20151038 kayıt2014656 kayıt2013853 kayıt2012785 kayıt2011651 kayıt2010529 kayıt2009438 kayıt2008543 kayıt2007525 kayıt2006507 kayıt2005276 kayıt19931 kayıt19922 kayıt19541 kayıt",
-  "time": "2026-11-18T17:45:32+00:00",
-  "url": "https://www.tsf.org.tr/haberler/arsiv"
- },
- {
-  "ai": null,
-  "hot": [
    "tarih"
   ],
   "new_links": [
@@ -1244,5 +1233,19 @@
   "snippet": "➖ 31 etkinlik2026 Etkinlik Takvimi\n➕ 30 etkinlik2026 Etkinlik Takvimi\n➖ 21KAS\n➖ 2026 Dünya Yaş Grupları Satranç Şampiyonası (8 - 10 - 12 Yaş)\n➖ 21–29 Kasım 2026·Gürcistan - Batum",
   "time": "2026-11-29T21:20:29+00:00",
   "url": "https://www.tsf.org.tr/takvim"
+ },
+ {
+  "ai": null,
+  "hot": [],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/etkinlik/1067",
+    "3ARA2026 Türkiye Şampiyonası3–14 Aralık 2026·Gaziantep"
+   ]
+  ],
+  "page": "Ana Sayfa",
+  "snippet": "➖ 21KAS\n➖ 2026 Dünya Yaş Grupları Satranç Şampiyonası (8 - 10 - 12 Yaş)\n➖ 21–29 Kasım 2026·Gürcistan - Batum\n➕ 3ARA\n➕ 2026 Türkiye Şampiyonası\n➕ 3–14 Aralık 2026·Gaziantep",
+  "time": "2026-11-29T21:59:41+00:00",
+  "url": "https://www.tsf.org.tr/"
  }
 ]
