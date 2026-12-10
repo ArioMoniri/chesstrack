@@ -1,6 +1,6 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"ood4653qjx1ka1\"",
+  "etag": "\"tc3gzfnmmp1k4w\"",
   "hash": "159b468e5166f3badc311d0f33517109dd54395a146d09c33f16fc13bfd69edb",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -142,7 +142,7 @@
   }
  },
  "https://www.tsf.org.tr/belgeler": {
-  "etag": "\"158tgjo10b8n8p\"",
+  "etag": "\"ulzxq92t1rn9b\"",
   "hash": "8374cb781423ebb4d2b926e8a8236cc69087de06dccf26df34d66b12453e034e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -401,7 +401,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1066": {
-  "etag": "\"vhlcfvgefjkbn\"",
+  "etag": "\"knj3q82s3ykcu\"",
   "hash": "6b6be7a7f021b1fc139212d353d874d3f2697a3aaf15b97ae62e6243b0e12a68",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -452,7 +452,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1067": {
-  "etag": "\"15269wy4i72kph\"",
+  "etag": "\"12kd37ejnrukra\"",
   "hash": "511dd3aecdb9907b7dd3193c0fd23d67fb801ee7a20277055dc193983090549d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -558,7 +558,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1087": {
-  "etag": "\"14m64yvrg10ob0\"",
+  "etag": "\"129r96bkfxcoct\"",
   "hash": "e236ac91e5040db7d6d9516041c8c223678d3c862e63895095901cb8f1f4a051",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -616,8 +616,8 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1089": {
-  "etag": "\"cerayzy9eejs3\"",
-  "hash": "c068273912d5a9e1402d8155ad3655abbb0a512b1299e48acaf521ae5a39fa2c",
+  "etag": "\"qriu4nizfdkuq\"",
+  "hash": "4c3ef0ad2c64a9ade6137f491fa8d709ec5d5fa92820a3ec3d1b16dbbfee72e3",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -633,10 +633,11 @@
    "Ulusal",
    "2026 - 2027 Türkiye Küçükler Satranç Şampiyonası",
    "Tarih23–30 Ocak 2027",
+   "YerAntalya",
    "Etkinlik türüUlusal",
    "Etkinliği takip et",
    "Tarihleri takvimine ekle, organizasyon ve belgelerini incele.",
-   "Takvimime ekleOrganizasyonlarYönergeler ve belgeler",
+   "Takvimime ekleOrganizasyon sitesiOrganizasyonlarYönergeler ve belgeler",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "Mürsel Uluç Mahallesi, 931. Cadde No:14",
    "Çankaya / Ankara",
@@ -649,6 +650,7 @@
    "Gençlik ve Spor BakanlığıFIDEEuropean Chess UnionOnline İşlemlerTSF Market"
   ],
   "links": {
+   "https://tyg2027.tsf.org.tr/": "Organizasyon sitesi",
    "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "https://www.tsf.org.tr/belgeler": "Yönergeler ve belgeler",
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
@@ -666,8 +668,8 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1090": {
-  "etag": "\"i6hmkawdqijs9\"",
-  "hash": "6b3c29e4200d8105e8c6002521aac7b43607b710f4dbbd3e8d92f34eff88ef67",
+  "etag": "\"15029tddtkhkve\"",
+  "hash": "e885d6cf52d668069c5a58603f8bec2e4a5bb3a4c4505f85316012e6c2d9e284",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -683,10 +685,11 @@
    "Ulusal",
    "2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası",
    "Tarih23–30 Ocak 2027",
+   "YerAntalya",
    "Etkinlik türüUlusal",
    "Etkinliği takip et",
    "Tarihleri takvimine ekle, organizasyon ve belgelerini incele.",
-   "Takvimime ekleOrganizasyonlarYönergeler ve belgeler",
+   "Takvimime ekleOrganizasyon sitesiOrganizasyonlarYönergeler ve belgeler",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "Mürsel Uluç Mahallesi, 931. Cadde No:14",
    "Çankaya / Ankara",
@@ -712,11 +715,12 @@
    "https://www.tsf.org.tr/sss": "Sıkça Sorulan Sorular",
    "https://www.tsf.org.tr/takvim": "Takvime dön",
    "https://www.tsf.org.tr/temsilcilikler": "İl Temsilcilikleri",
-   "https://www.tsf.org.tr/turnuvalar": "Organizasyonlar"
+   "https://www.tsf.org.tr/turnuvalar": "Organizasyonlar",
+   "https://yildizlar2027.tsf.org.tr/": "Organizasyon sitesi"
   }
  },
  "https://www.tsf.org.tr/etkinlik/1091": {
-  "etag": "\"13parp80qggjux\"",
+  "etag": "\"168d39hrtn4jwq\"",
   "hash": "ba171b24d204de8dbdd81f3ff1f06a53cdc239bc37ad204dd2c64876dd7a8a98",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -766,7 +770,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1092": {
-  "etag": "\"je5fcjlqbijtd\"",
+  "etag": "\"128on77y6h6jv6\"",
   "hash": "fd06f8f6861f7d35d42c3fb80cc5eac5819c62a230de418a2ae4e2e5c0bc9324",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -816,7 +820,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1096": {
-  "etag": "\"yl4f33w1npk7o\"",
+  "etag": "\"qj5luanhwsk9h\"",
   "hash": "db77144dbaac195427cfb571b619f37f23a6a749a9ed430cee587109b1e7d488",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -918,7 +922,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1099": {
-  "etag": "\"frv1ojy67zjuy\"",
+  "etag": "\"rshevebzg7jwr\"",
   "hash": "fe340100782b5e7318205b0e1667d5d249e884ef65aaca5aa7a17d3132ab3d61",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -968,7 +972,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1102": {
-  "etag": "\"108cebqsnjs1\"",
+  "etag": "\"bjrhokgzkyjt8\"",
   "hash": "2524c73633cc2ad741a9b72d95a9889e3af9f1bf9b2a67c66bdcbe1b1445bbb7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1018,7 +1022,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1105": {
-  "etag": "\"14kljfz8f3yjrz\"",
+  "etag": "\"14b4c8igfovjt6\"",
   "hash": "bf5c6664a8b679589a76e33a10f7cefd1dd9222d5f70ec20c67c2b91c403ad0f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1068,7 +1072,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1106": {
-  "etag": "\"yqyjyqu1nljs9\"",
+  "etag": "\"ok3hhbnujljtg\"",
   "hash": "8f093171c93c66209443b9dac8ad987690e20ec6e830d823cbe55158a5fff834",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1118,7 +1122,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1119": {
-  "etag": "\"d8pzv0lmu5jsb\"",
+  "etag": "\"1713xbb0ubzjti\"",
   "hash": "4a8f0dd41920897baec7b98e68e0b9cbbb22dd16dfaf0ec0aca00b5474c39d64",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1168,7 +1172,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1121": {
-  "etag": "\"w2lov1su56k81\"",
+  "etag": "\"mi4q8133pyk98\"",
   "hash": "6d3ed7edcd147937651450f54e674d22758d2d1ee7a11baa9fe7f565987f27b8",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1219,7 +1223,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1122": {
-  "etag": "\"vfyp0l5gzska6\"",
+  "etag": "\"j3kfbbuxrkbd\"",
   "hash": "d3311a1ad398f85730b6c8bf2b3c9a99f4f145e49306c3fa77992666e20fe401",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1270,7 +1274,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1123": {
-  "etag": "\"szxhanwdr4k7u\"",
+  "etag": "\"hxsv1rhvyek91\"",
   "hash": "7e2b8d7a9bc9f7c4c40fc5522ee34ebaed1a827b1a996077b596de83ccb4653e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1321,7 +1325,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1124": {
-  "etag": "\"23rh7wvn40k8s\"",
+  "etag": "\"me3ge5b9j7k9z\"",
   "hash": "23e7e633a20984011c44c328947c9c3b0a2d9c69228a6a8cc97860a6e0b6c88f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1372,7 +1376,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1125": {
-  "etag": "\"e7er2j6pv1k8m\"",
+  "etag": "\"pq6b3e6ayuk9t\"",
   "hash": "4e81b38cee69191a9753249ff83c915bb7bec67c275c6b66a9c2c04377fd1946",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1586,8 +1590,8 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi": {
-  "etag": "\"ynfaeowygp1abp\"",
-  "hash": "890679cc573e07b05e77ee40c5e054f1e55c4c64b6016fdbb3e58662917a834b",
+  "etag": "\"mcju6wwdy11ahf\"",
+  "hash": "bcb6e11afc391836e054ef4e4bdbf1d61964ddf9fb162061fd0a0e58706f65bb",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -1617,10 +1621,10 @@
    "25–31 Aralık 2026·İstanbul",
    "23OCA",
    "2026 - 2027 Türkiye Küçükler Satranç Şampiyonası",
-   "23–30 Ocak 2027",
+   "23–30 Ocak 2027·Antalya",
    "23OCA",
    "2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası",
-   "23–30 Ocak 2027",
+   "23–30 Ocak 2027·Antalya",
    "25OCA",
    "2026 - 2027 Eğitim - Öğretim Yarı Yıl Tatili",
    "25 Ocak 2027 – 5 Şubat 2027",
@@ -1708,8 +1712,8 @@
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
    "https://www.tsf.org.tr/etkinlik/1067": "3ARA2026 Türkiye Şampiyonası3–14 Aralık 2026·Gaziantep",
    "https://www.tsf.org.tr/etkinlik/1087": "25ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası25–31 Aralık 2026·İstanbul",
-   "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027",
-   "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027",
+   "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
+   "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027·Antalya",
    "https://www.tsf.org.tr/etkinlik/1091": "13ŞUB2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası İl Yarışmaları13 Şubat 2027 – 4 Nisan 2027",
    "https://www.tsf.org.tr/etkinlik/1092": "13MAR2026 - 2027 Kulüpler Şampiyonası İl - Yöre Yarışmaları13 Mart 2027 – 13 Haziran 2027",
    "https://www.tsf.org.tr/etkinlik/1093": "25OCA2026 - 2027 Eğitim - Öğretim Yarı Yıl Tatili25 Ocak 2027 – 5 Şubat 2027",
@@ -3054,7 +3058,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-sampiyonasi": {
-  "etag": "\"x8ztymn2a4rmo\"",
+  "etag": "\"10h17rnmbu3rna\"",
   "hash": "663e5e23d5a0b538730b1637c8fa5b2f6e5070e7c1611f11d9706734bc24c0a3",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3452,7 +3456,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/birincilig": {
-  "etag": "\"fywzob3zf1l29\"",
+  "etag": "\"1546ztawem5l42\"",
   "hash": "828790fa528475e544eeea3c6c4cbb0c5dbe009a6ac96afef1037e74eac52887",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3519,7 +3523,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/ikincilig": {
-  "etag": "\"a2nnrvd7oxkry\"",
+  "etag": "\"l68w20qk60ksk\"",
   "hash": "5603d7014b14ab277cf79774d9c61546257af7f8c72b94d26770d70925ec856f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3586,7 +3590,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/kulupler": {
-  "etag": "\"6how5uqbw8lo7\"",
+  "etag": "\"11whrkchgihlq0\"",
   "hash": "4eb832eb3172d538b178ea9d3d7da096b8458cf9ad0d9990d976f499351e7073",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3653,7 +3657,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/superlig": {
-  "etag": "\"elkdpfir37lb4\"",
+  "etag": "\"bbr98by6nylbq\"",
   "hash": "ec42c5cb593f83a2af3e34dfc7381c3f49f179367b791189ee0b811af39ed7b5",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3720,7 +3724,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/tky": {
-  "etag": "\"w3p618lv5elyo\"",
+  "etag": "\"si298bzotolza\"",
   "hash": "7eda27dec5d272244f3d648871dc561668915547e3da37840846b816117529ef",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3787,8 +3791,8 @@
   }
  },
  "https://www.tsf.org.tr/takvim": {
-  "etag": "\"ynfaeowygp1abp\"",
-  "hash": "890679cc573e07b05e77ee40c5e054f1e55c4c64b6016fdbb3e58662917a834b",
+  "etag": "\"mcju6wwdy11ahf\"",
+  "hash": "bcb6e11afc391836e054ef4e4bdbf1d61964ddf9fb162061fd0a0e58706f65bb",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -3818,10 +3822,10 @@
    "25–31 Aralık 2026·İstanbul",
    "23OCA",
    "2026 - 2027 Türkiye Küçükler Satranç Şampiyonası",
-   "23–30 Ocak 2027",
+   "23–30 Ocak 2027·Antalya",
    "23OCA",
    "2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası",
-   "23–30 Ocak 2027",
+   "23–30 Ocak 2027·Antalya",
    "25OCA",
    "2026 - 2027 Eğitim - Öğretim Yarı Yıl Tatili",
    "25 Ocak 2027 – 5 Şubat 2027",
@@ -3909,8 +3913,8 @@
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
    "https://www.tsf.org.tr/etkinlik/1067": "3ARA2026 Türkiye Şampiyonası3–14 Aralık 2026·Gaziantep",
    "https://www.tsf.org.tr/etkinlik/1087": "25ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası25–31 Aralık 2026·İstanbul",
-   "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027",
-   "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027",
+   "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
+   "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027·Antalya",
    "https://www.tsf.org.tr/etkinlik/1091": "13ŞUB2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası İl Yarışmaları13 Şubat 2027 – 4 Nisan 2027",
    "https://www.tsf.org.tr/etkinlik/1092": "13MAR2026 - 2027 Kulüpler Şampiyonası İl - Yöre Yarışmaları13 Mart 2027 – 13 Haziran 2027",
    "https://www.tsf.org.tr/etkinlik/1093": "25OCA2026 - 2027 Eğitim - Öğretim Yarı Yıl Tatili25 Ocak 2027 – 5 Şubat 2027",
@@ -4308,7 +4312,7 @@
   }
  },
  "https://www.tsf.org.tr/turnuva-arsivi/arsiv-f2b638588ff3": {
-  "etag": "\"72162m1qixfk9\"",
+  "etag": "\"12xcj3l8efoflg\"",
   "hash": "5bd7760ce969abf20c7432bc8a25f9c01050640c8ad7818ca462eb7da4c10c42",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
