@@ -2,29 +2,6 @@
  {
   "ai": null,
   "hot": [],
-  "new_links": [],
-  "page": "Belge Merkezi",
-  "snippet": "➖ 172 belge · 13 alt kategori\n➕ 173 belge · 13 alt kategori",
-  "time": "2026-11-27T09:06:49+00:00",
-  "url": "https://www.tsf.org.tr/belgeler"
- },
- {
-  "ai": null,
-  "hot": [],
-  "new_links": [
-   [
-    "https://www.tsf.org.tr/haber/2026-tuerkiye-hizli-ve-yildirim-satranc-sampiyonasi-bursa-da-duezenlenecek",
-    "Haberi oku"
-   ]
-  ],
-  "page": "Ana Sayfa",
-  "snippet": "➕ GÜNCEL HABER\n➕ 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➕ 27 Kasım 2026\n➕ Haberi oku\n➖ GÜNCEL HABER\n➖ Türk Satranç Birliği Bireysel Şampiyonası devam ediyor\n➖ 23 Kasım 2026\n➖ Haberi oku\n➖ 1GM Ediz Gürel'den Birincilik!\n➖ 2Salesforce FIDE Dünya Şampiyonası\n➖ 3Öğretmenler Günü Kutlu Olsun!\n➖ 4Dünya Hızlı ve Yıldırım Satranç Şampiyonası Medya Akreditasyonu\n➖ 5 Türk Satranç Birliği Bireysel Şampiyonası devam ediyor\n➕ 1 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➕ 2GM Ediz Gürel'den Birincilik!\n➕ 3Salesforce FIDE Dünya Şampiyonası\n➕ 4Öğretmenler Günü Kutlu Olsun!\n➕ 5Dünya Hızlı ve Yıldırım Satranç Şampiyonası Medya Akreditasyonu\n➕ 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➕ Haberi oku\n➕ Haber\n➕ 27 Kasım 2026\n➖ Haberi oku\n➖ Haber\n➖ 24 Kasım 2026\n➖ Öğretmenler Günü Kutlu Olsun!",
-  "time": "2026-11-27T12:56:57+00:00",
-  "url": "https://www.tsf.org.tr/"
- },
- {
-  "ai": null,
-  "hot": [],
   "new_links": [
    [
     "https://www.tsf.org.tr/haber/2026-tuerkiye-hizli-ve-yildirim-satranc-sampiyonasi-bursa-da-duezenlenecek",
@@ -1324,5 +1301,27 @@
   "snippet": "➖ 30 etkinlik2026 Etkinlik Takvimi\n➕ 29 etkinlik2026 Etkinlik Takvimi\n➖ 21MAR\n➖ 2027 Avrupa Okullar Satranç Şampiyonası\n➖ 21–31 Mart 2027·Antalya",
   "time": "2026-12-09T10:41:36+00:00",
   "url": "https://www.tsf.org.tr/takvim"
+ },
+ {
+  "ai": null,
+  "hot": [
+   "antalya"
+  ],
+  "new_links": [],
+  "page": "Güncel Haberler",
+  "snippet": "➕ Haber\n➕ 2 Aralık 2026\n➕ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➕ Haberi oku\n➖ Haber\n➖ 2 Aralık 2026\n➖ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➖ Haberi oku",
+  "time": "2026-12-10T08:24:18+00:00",
+  "url": "https://www.tsf.org.tr/guncel-haberler"
+ },
+ {
+  "ai": null,
+  "hot": [
+   "antalya"
+  ],
+  "new_links": [],
+  "page": "Tüm İl Haberleri",
+  "snippet": "➕ Haber\n➕ 2 Aralık 2026\n➕ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➕ Haberi oku\n➖ Haber\n➖ 2 Aralık 2026\n➖ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➖ Haberi oku",
+  "time": "2026-12-10T08:24:18+00:00",
+  "url": "https://www.tsf.org.tr/tum-il-haberleri"
  }
 ]
