@@ -1,7 +1,7 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"12h79gpawz71oqq\"",
-  "hash": "ec5ea4af8a90c4c18cc71257dd30f6bdd919e3ceb0775f846fe6fa088a658eb8",
+  "etag": "\"d83medgfe91kan\"",
+  "hash": "159b468e5166f3badc311d0f33517109dd54395a146d09c33f16fc13bfd69edb",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -12,30 +12,9 @@
    "Kaynaklar",
    "Online İşlemler",
    "GÜNCEL HABER",
-   "Gymnasiade 2026 Sona Erdi",
-   "8 Aralık 2026",
+   "2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek",
+   "2 Aralık 2026",
    "Haberi oku",
-   "GÜNCEL HABER",
-   "FIDE Komisyon ve Komite Atamaları Gerçekleştirildi",
-   "8 Aralık 2026",
-   "Haberi oku",
-   "GÜNCEL HABER",
-   "2026 Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!",
-   "7 Aralık 2026",
-   "Haberi oku",
-   "GÜNCEL HABER",
-   "Fatma Nisa Çelik WCM Oldu!",
-   "7 Aralık 2026",
-   "Haberi oku",
-   "GÜNCEL HABER",
-   "2026 Türkiye Satranç Şampiyonası Gaziantep'te Başladı",
-   "4 Aralık 2026",
-   "Haberi oku",
-   "1Gymnasiade 2026 Sona Erdi",
-   "2FIDE Komisyon ve Komite Atamaları Gerçekleştirildi",
-   "32026 Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!",
-   "4Fatma Nisa Çelik WCM Oldu!",
-   "52026 Türkiye Satranç Şampiyonası Gaziantep'te Başladı",
    "Lisans İşlemleriUKD SorgulamaCanlı İzlemeELO ListeleriHakemlikAntrenörlük",
    "Takvimde Sıradaki",
    "Önemli turnuva ve etkinlikler",
@@ -142,13 +121,12 @@
    "https://www.tsf.org.tr/federasyon/tarihce": "GEÇMİŞTEN BUGÜNESatranç TarihiSatrancın geçmişine bir yolculuk. Oyunu ve ustalarını tanı.Hikâyeyi keşfet",
    "https://www.tsf.org.tr/federasyon/tsf-hesap-numaralari": "Hesap Numaraları",
    "https://www.tsf.org.tr/federasyon/yonetim-kurulu": "Yönetim Kurulu",
-   "https://www.tsf.org.tr/haber/2026-avrupa-hizli-ve-yildirim-satranc-sampiyonasi-portekiz-de": "Haberi oku",
-   "https://www.tsf.org.tr/haber/2026-tuerkiye-satranc-sampiyonasi-gaziantep-te-basladi": "Haberi oku",
+   "https://www.tsf.org.tr/haber/2026-avrupa-hizli-ve-yildirim-satranc-sampiyonasi-portekiz-de": "2026 Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!",
+   "https://www.tsf.org.tr/haber/2027-tuerkiye-kuecuekler-ve-yildizlar-satranc-sampiyonasi-antalya-da-duezenlenecek": "Haberi oku",
    "https://www.tsf.org.tr/haber/article-14": "DuyuruVefat ve Başsağlığı",
    "https://www.tsf.org.tr/haber/erisilebilir-satranc-rehberi-yayimlandi": "DuyuruErişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi",
-   "https://www.tsf.org.tr/haber/fatma-nisa-celik-wcm-oldu": "Haberi oku",
-   "https://www.tsf.org.tr/haber/fide-komisyon-ve-komite-atamalari-gerceklestirildi": "Haberi oku",
-   "https://www.tsf.org.tr/haber/gymnasiade-2026-sona-erdi": "Haberi oku",
+   "https://www.tsf.org.tr/haber/fide-komisyon-ve-komite-atamalari-gerceklestirildi": "FIDE Komisyon ve Komite Atamaları Gerçekleştirildi",
+   "https://www.tsf.org.tr/haber/gymnasiade-2026-sona-erdi": "Gymnasiade 2026 Sona Erdi",
    "https://www.tsf.org.tr/haber/resmi-konaklama-coezuem-ortagi-nin-belirlenmesi-suerecine-iliskin-bilgilendirme": "DuyuruResmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme",
    "https://www.tsf.org.tr/haberler": "Tüm haberler",
    "https://www.tsf.org.tr/iletisim": "İletişim",
@@ -267,7 +245,7 @@
   }
  },
  "https://www.tsf.org.tr/duyurular": {
-  "etag": "\"13csbcmlzal35ur\"",
+  "etag": "\"yy3xxwkjoj35vy\"",
   "hash": "c943fb0687e2319a0613c2c8a1580e60c02206580f9afd27deae5dd5db9ce192",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1445,7 +1423,7 @@
   }
  },
  "https://www.tsf.org.tr/guncel-haberler": {
-  "etag": "\"xntixwhkxd97z6\"",
+  "etag": "\"22850evtzq97zs\"",
   "hash": "ddd98d7375a7b6c01ce627f41d39952c39694e690edba60521ce8e8e2c94d11f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3972,7 +3950,7 @@
   }
  },
  "https://www.tsf.org.tr/tum-il-haberleri": {
-  "etag": "\"xntixwhkxd97z6\"",
+  "etag": "\"22850evtzq97zs\"",
   "hash": "ddd98d7375a7b6c01ce627f41d39952c39694e690edba60521ce8e8e2c94d11f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",

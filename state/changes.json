@@ -8,20 +8,6 @@
     "2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek"
    ]
   ],
-  "page": "Güncel Haberler",
-  "snippet": "➖ 1158 haber\n➕ 1159 haber\n➕ Haber\n➕ 27 Kasım 2026\n➕ 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➕ Haberi oku\n➖ Haber\n➖ 20 Kasım 2026\n➖ IM HASAN HÜSEYİN ÇELİK İKİNCİ OLDU!\n➖ Haberi oku",
-  "time": "2026-11-27T12:56:59+00:00",
-  "url": "https://www.tsf.org.tr/guncel-haberler"
- },
- {
-  "ai": null,
-  "hot": [],
-  "new_links": [
-   [
-    "https://www.tsf.org.tr/haber/2026-tuerkiye-hizli-ve-yildirim-satranc-sampiyonasi-bursa-da-duezenlenecek",
-    "2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek"
-   ]
-  ],
   "page": "Tüm İl Haberleri",
   "snippet": "➖ 1158 haber\n➕ 1159 haber\n➕ Haber\n➕ 27 Kasım 2026\n➕ 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➕ Haberi oku\n➖ Haber\n➖ 20 Kasım 2026\n➖ IM HASAN HÜSEYİN ÇELİK İKİNCİ OLDU!\n➖ Haberi oku",
   "time": "2026-11-27T12:56:59+00:00",
@@ -1323,5 +1309,21 @@
   "snippet": "➕ Haber\n➕ 2 Aralık 2026\n➕ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➕ Haberi oku\n➖ Haber\n➖ 2 Aralık 2026\n➖ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➖ Haberi oku",
   "time": "2026-12-10T08:24:18+00:00",
   "url": "https://www.tsf.org.tr/tum-il-haberleri"
+ },
+ {
+  "ai": null,
+  "hot": [
+   "antalya"
+  ],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/haber/2027-tuerkiye-kuecuekler-ve-yildizlar-satranc-sampiyonasi-antalya-da-duezenlenecek",
+    "Haberi oku"
+   ]
+  ],
+  "page": "Ana Sayfa",
+  "snippet": "➖ Gymnasiade 2026 Sona Erdi\n➖ 8 Aralık 2026\n➕ 2027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➕ 2 Aralık 2026\n➖ GÜNCEL HABER\n➖ FIDE Komisyon ve Komite Atamaları Gerçekleştirildi\n➖ 8 Aralık 2026\n➖ Haberi oku\n➖ GÜNCEL HABER\n➖ 2026 Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!\n➖ 7 Aralık 2026\n➖ Haberi oku\n➖ GÜNCEL HABER\n➖ Fatma Nisa Çelik WCM Oldu!\n➖ 7 Aralık 2026\n➖ Haberi oku\n➖ GÜNCEL HABER\n➖ 2026 Türkiye Satranç Şampiyonası Gaziantep'te Başladı\n➖ 4 Aralık 2026\n➖ Haberi oku\n➖ 1Gymnasiade 2026 Sona Erdi\n➖ 2FIDE Komisyon ve Komite Atamaları Gerçekleştirildi\n➖ 32026 Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!\n➖ 4Fatma Nisa Çelik WCM Oldu!\n➖ 52026 Türkiye Satranç Şampiyonası Gaziantep'te Başladı",
+  "time": "2026-12-10T08:25:14+00:00",
+  "url": "https://www.tsf.org.tr/"
  }
 ]
