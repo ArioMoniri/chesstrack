@@ -5,20 +5,6 @@
   "new_links": [
    [
     "https://www.tsf.org.tr/haber/sporcularimizin-ue-nvanlari-onaylandi",
-    "Haberi oku"
-   ]
-  ],
-  "page": "Ana Sayfa",
-  "snippet": "➕ GÜNCEL HABER\n➕ SPORCULARIMIZIN ÜNVANLARI ONAYLANDI!\n➕ 1 Aralık 2026\n➕ Haberi oku\n➖ GÜNCEL HABER\n➖ Salesforce FIDE Dünya Şampiyonası\n➖ 24 Kasım 2026\n➖ Haberi oku\n➖ 1Yeni sponsorluk anlaşması imzalandı\n➖ 2IM ARDA ÇAMLAR’DAN BRONZ MADALYA!\n➖ 3 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➖ 4GM Ediz Gürel'den Birincilik!\n➖ 5Salesforce FIDE Dünya Şampiyonası\n➕ 1SPORCULARIMIZIN ÜNVANLARI ONAYLANDI!\n➕ 2Yeni sponsorluk anlaşması imzalandı\n➕ 3IM ARDA ÇAMLAR’DAN BRONZ MADALYA!\n➕ 4 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek\n➕ 5GM Ediz Gürel'den Birincilik!\n➕ 1 Aralık 2026\n➕ SPORCULARIMIZIN ÜNVANLARI ONAYLANDI!\n➕ Haberi oku\n➕ Haber\n➖ Haberi oku\n➖ Haber\n➖ 27 Kasım 2026\n➖ 2026 Türkiye Hızlı ve Yıldırım Satranç Şampiyonası Bursa'da düzenlenecek",
-  "time": "2026-12-01T09:28:07+00:00",
-  "url": "https://www.tsf.org.tr/"
- },
- {
-  "ai": null,
-  "hot": [],
-  "new_links": [
-   [
-    "https://www.tsf.org.tr/haber/sporcularimizin-ue-nvanlari-onaylandi",
     "SPORCULARIMIZIN ÜNVANLARI ONAYLANDI!"
    ]
   ],
@@ -1332,5 +1318,39 @@
   "snippet": "➖ Şampiyonanın salonu, programı, akreditasyon ve izleyici bilgileri önümüzdeki haftalarda resmî kanallarımızdan duyurulacaktır.",
   "time": "2026-12-11T14:29:34+00:00",
   "url": "https://www.tsf.org.tr/etkinlik/1087"
+ },
+ {
+  "ai": null,
+  "hot": [
+   "antalya",
+   "side",
+   "lara"
+  ],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/etkinlik/1087",
+    "Detaylar"
+   ],
+   [
+    "https://tyg2027.tsf.org.tr/",
+    "Turnuva sitesi"
+   ],
+   [
+    "https://www.tsf.org.tr/etkinlik/1089",
+    "Detaylar"
+   ],
+   [
+    "https://yildizlar2027.tsf.org.tr/",
+    "Turnuva sitesi"
+   ],
+   [
+    "https://www.tsf.org.tr/etkinlik/1090",
+    "Detaylar"
+   ]
+  ],
+  "page": "Ana Sayfa",
+  "snippet": "➕ Öne Çıkan Turnuvalar\n➕ Uluslararası\n➕ 2026 Dünya Hızlı Yıldırım Satranç Şampiyonası\n➕ 26–30 Aralık 2026·İstanbul\n➕ Turnuva sitesiDetaylar\n➕ Ulusal\n➕ 2026 - 2027 Türkiye Küçükler Satranç Şampiyonası\n➕ 23–30 Ocak 2027·Antalya\n➕ Turnuva sitesiDetaylar\n➕ Ulusal\n➕ 2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası\n➕ 23–30 Ocak 2027·Antalya\n➕ Turnuva sitesiDetaylar",
+  "time": "2026-12-11T15:23:53+00:00",
+  "url": "https://www.tsf.org.tr/"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"qbw6g3c1qp1ol2\"",
-  "hash": "32ed8360b3bc0bff3cf2f4d3850529152c60bb0521d0a965fbc7724a9622cc1b",
+  "etag": "\"11c0omrqa9a1t86\"",
+  "hash": "be03903bfc5575430ad5608475e21c3953b80410ec29bea118ae5121fd0fdc98",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -36,6 +36,19 @@
    "3Gymnasiade 2026 Sona Erdi",
    "4FIDE Komisyon ve Komite Atamaları Gerçekleştirildi",
    "52026 Avrupa Hızlı ve Yıldırım Satranç Şampiyonası Portekiz'de!",
+   "Öne Çıkan Turnuvalar",
+   "Uluslararası",
+   "2026 Dünya Hızlı Yıldırım Satranç Şampiyonası",
+   "26–30 Aralık 2026·İstanbul",
+   "Turnuva sitesiDetaylar",
+   "Ulusal",
+   "2026 - 2027 Türkiye Küçükler Satranç Şampiyonası",
+   "23–30 Ocak 2027·Antalya",
+   "Turnuva sitesiDetaylar",
+   "Ulusal",
+   "2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası",
+   "23–30 Ocak 2027·Antalya",
+   "Turnuva sitesiDetaylar",
    "Lisans İşlemleriUKD SorgulamaCanlı İzlemeELO ListeleriHakemlikAntrenörlük",
    "Takvimde Sıradaki",
    "Önemli turnuva ve etkinlikler",
@@ -126,6 +139,7 @@
   "links": {
    "http://lisans.tsf.org.tr/": "Lisans İşlemleri",
    "http://ukd.tsf.org.tr/": "UKD Sorgulama",
+   "https://tyg2027.tsf.org.tr/": "Turnuva sitesi",
    "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "https://www.tsf.org.tr/belgeler": "Belge Merkezi",
    "https://www.tsf.org.tr/belgeler?q=ELO": "ELO Listeleri",
@@ -134,6 +148,9 @@
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
    "https://www.tsf.org.tr/egitim/okulda-satranc": "SATRANÇ EĞİTİMİOkulda SatrançSatrançla tanış, yeni beceriler kazan. İlk hamleni birlikte atalım.Keşfetmeye başla",
    "https://www.tsf.org.tr/etkinlik/1067": "3ARA2026 Türkiye Şampiyonası3–14 Aralık 2026·Gaziantep",
+   "https://www.tsf.org.tr/etkinlik/1087": "Detaylar",
+   "https://www.tsf.org.tr/etkinlik/1089": "Detaylar",
+   "https://www.tsf.org.tr/etkinlik/1090": "Detaylar",
    "https://www.tsf.org.tr/etkinlik/1117": "16EYL2026 - 2027 TSF Sezon Başlangıç16 Eylül 2026 – 15 Eylül 2027",
    "https://www.tsf.org.tr/federasyon": "Hakkımızda",
    "https://www.tsf.org.tr/federasyon/il-temsilcilikleri/106-istanbul-il-ve-ilce-temsilcileri": "İl sayfası",
@@ -160,11 +177,12 @@
    "https://www.tsf.org.tr/sss": "Sıkça Sorulan Sorular",
    "https://www.tsf.org.tr/takvim": "Tüm etkinlikler",
    "https://www.tsf.org.tr/temsilcilikler": "İl Temsilcilikleri",
-   "https://www.tsf.org.tr/yayinlar/mavi-kale/47": "47. SAYIMavi KaleSatranca yeni bir pencereden bak. Derginin sayfalarında satranç kültürünü keşfet."
+   "https://www.tsf.org.tr/yayinlar/mavi-kale/47": "47. SAYIMavi KaleSatranca yeni bir pencereden bak. Derginin sayfalarında satranç kültürünü keşfet.",
+   "https://yildizlar2027.tsf.org.tr/": "Turnuva sitesi"
   }
  },
  "https://www.tsf.org.tr/belgeler": {
-  "etag": "\"91ih41ts3kn8p\"",
+  "etag": "\"14o7tok8hmqn8p\"",
   "hash": "8374cb781423ebb4d2b926e8a8236cc69087de06dccf26df34d66b12453e034e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -423,7 +441,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1066": {
-  "etag": "\"1elpu1b2hbkcu\"",
+  "etag": "\"15crdtlbsvkcu\"",
   "hash": "6b6be7a7f021b1fc139212d353d874d3f2697a3aaf15b97ae62e6243b0e12a68",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -474,7 +492,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1067": {
-  "etag": "\"1smnzx806pkqo\"",
+  "etag": "\"128rm0z7fsrkqo\"",
   "hash": "511dd3aecdb9907b7dd3193c0fd23d67fb801ee7a20277055dc193983090549d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -580,7 +598,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1087": {
-  "etag": "\"10jd7tt6aannxd\"",
+  "etag": "\"8qwequq6mcnxz\"",
   "hash": "89a153838e5fe176ca497cec95cbafed9d3420f95f23518776c6cc0d6586efa7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -637,7 +655,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1089": {
-  "etag": "\"1157o5aoqgiovd\"",
+  "etag": "\"16tx2cidsauou2\"",
   "hash": "4ead97e438d851615011ead983801d86764ea9c228eedb542be5c1d4e8ac370d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -697,7 +715,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1090": {
-  "etag": "\"15qjkayx1saow1\"",
+  "etag": "\"d147zfcxzrou4\"",
   "hash": "1ddcdbecc665bd05cf2be9e4e1c5f39b7550c107e53c8e5900b08b3657f4348e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -757,7 +775,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1091": {
-  "etag": "\"j0oqvbhr7ujy1\"",
+  "etag": "\"pqb53ukg77jw4\"",
   "hash": "ba171b24d204de8dbdd81f3ff1f06a53cdc239bc37ad204dd2c64876dd7a8a98",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -807,7 +825,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1092": {
-  "etag": "\"14rm72hj1qyjwh\"",
+  "etag": "\"bixkvslrfojuk\"",
   "hash": "fd06f8f6861f7d35d42c3fb80cc5eac5819c62a230de418a2ae4e2e5c0bc9324",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -857,7 +875,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1096": {
-  "etag": "\"phtho3uayzkas\"",
+  "etag": "\"dquph5wt6uk8v\"",
   "hash": "db77144dbaac195427cfb571b619f37f23a6a749a9ed430cee587109b1e7d488",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -959,7 +977,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1099": {
-  "etag": "\"unzz9e6cihjw5\"",
+  "etag": "\"owtpqcuf7vjw5\"",
   "hash": "fe340100782b5e7318205b0e1667d5d249e884ef65aaca5aa7a17d3132ab3d61",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1009,7 +1027,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1102": {
-  "etag": "\"htuj2exkv0jt8\"",
+  "etag": "\"hy88vd6r2bjt8\"",
   "hash": "2524c73633cc2ad741a9b72d95a9889e3af9f1bf9b2a67c66bdcbe1b1445bbb7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1059,7 +1077,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1105": {
-  "etag": "\"102unzpmkfejt6\"",
+  "etag": "\"r8egpvhhtjjt6\"",
   "hash": "bf5c6664a8b679589a76e33a10f7cefd1dd9222d5f70ec20c67c2b91c403ad0f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1109,7 +1127,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1106": {
-  "etag": "\"42xuztkc88jtg\"",
+  "etag": "\"160pqmzvlywjtg\"",
   "hash": "8f093171c93c66209443b9dac8ad987690e20ec6e830d823cbe55158a5fff834",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1159,7 +1177,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1119": {
-  "etag": "\"773zpox3din81\"",
+  "etag": "\"17di2whzap6n81\"",
   "hash": "c7079b2c1ada9f47b309487f01da386602ad3e1ad3020abcd0a647bf76db3058",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1216,7 +1234,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1121": {
-  "etag": "\"r9efizxkqlk98\"",
+  "etag": "\"vd3t2gs34pk98\"",
   "hash": "6d3ed7edcd147937651450f54e674d22758d2d1ee7a11baa9fe7f565987f27b8",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1634,7 +1652,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi": {
-  "etag": "\"a5w4vi9z6u1an9\"",
+  "etag": "\"ki0rg948bb1aja\"",
   "hash": "aa4e83d13128f64d31c7ba5bd66e5e4bd34f4a2d062170885480a7a7d589b674",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1797,7 +1815,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/acik-turnuvalar": {
-  "etag": "\"kyudghxo2w1nv1\"",
+  "etag": "\"3sqgzf47oj1nv1\"",
   "hash": "9be15a468f2675939c6d207afeff6d65dac18684aff39690eab09836f23efae7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2009,7 +2027,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/diger-turnuvalar": {
-  "etag": "\"hapadr807lqyw\"",
+  "etag": "\"gb67lolenhqwi\"",
   "hash": "8fb37f8b6258180fb6d57758f0ab7018a41b7af682ae14a5bb9d46a2ab5112e7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2220,7 +2238,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-emektarlar-satranc-sampiyonasi": {
-  "etag": "\"15cn022j1ghrzi\"",
+  "etag": "\"9jiulgj45zrzi\"",
   "hash": "3b765c1115c2de627c298f2b955a03600ce29a0d854d5252c4b90b61fa7ce4b5",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2326,7 +2344,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-gencler-sampiyonasi": {
-  "etag": "\"bd3ov7xubmpwi\"",
+  "etag": "\"gpdspvg9fmpu4\"",
   "hash": "9afe568a7cc984633f09da8bc85049dbc8fcb044548c429cc5f1fa61eba09599",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2589,7 +2607,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-is-bankasi-super-satranc-ligi": {
-  "etag": "\"11wsfa7xrs0rte\"",
+  "etag": "\"7qr7nnur0hrr0\"",
   "hash": "383d017e9ef17dfc9efdc7c3741fa67814774cdae3206ec96bc4766e0560f862",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2695,7 +2713,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-kadinlar-satranc-sampiyonasi": {
-  "etag": "\"5y39nu7w6is5k\"",
+  "etag": "\"17ftprg2epqs5k\"",
   "hash": "ee1b73af10a755fb548d4c3cea9f6473fe7454dc114d44c3caf07fd4d334ee27",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2801,7 +2819,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-kucukler-satranc-sampiyonasi": {
-  "etag": "\"731jncef9hrzl\"",
+  "etag": "\"suzqwwte1grx7\"",
   "hash": "1e62aa6e82a1c7b457efa5b9cfb70ec3bfe90bc2006a16b29955f02eb1217429",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2907,7 +2925,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-kulupler-satranc-sampiyonasi": {
-  "etag": "\"qjgbrvi9g1sb6\"",
+  "etag": "\"1dc1xpzby0sb6\"",
   "hash": "12ceb896006f31eeb6db3985b44440f93d8637b26c7d1cc669cfb45350b5ac7d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3013,7 +3031,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-kupasi": {
-  "etag": "\"f9compnq0inz0\"",
+  "etag": "\"y4u9iimpnpnz0\"",
   "hash": "e71b6a6fd0cc632fb96ba7299ad45fb0dced87e26784931b250c1f40eac9d8bc",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3102,7 +3120,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-sampiyonasi": {
-  "etag": "\"10lhgkubr7srmo\"",
+  "etag": "\"si91bix8ejrmo\"",
   "hash": "663e5e23d5a0b538730b1637c8fa5b2f6e5070e7c1611f11d9706734bc24c0a3",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3208,7 +3226,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-satranc-birinci-ligi": {
-  "etag": "\"13tzptrqbjuqeb\"",
+  "etag": "\"388xumwat9qeb\"",
   "hash": "39c3568c29194d1c16bf357c493ec612d6dba11aa93e8d1413665c7aba680f06",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3309,7 +3327,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-satranc-ikinci-ligi": {
-  "etag": "\"tomw74stp1nva\"",
+  "etag": "\"18aivgsa9xvnsw\"",
   "hash": "afefb220d2dc488dc7bdd670fb1929e7f4ae7e19babc80b62b95d0bafdfe0ea1",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3394,7 +3412,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-yildizlar-satranc-sampiyonasi": {
-  "etag": "\"16pmqfja5xxs00\"",
+  "etag": "\"m5rvircx2prxm\"",
   "hash": "0fe90fad22333aa746e86d798348bf138f886d6b70148a3402fb0e846be2333a",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3500,7 +3518,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/birincilig": {
-  "etag": "\"ir3xpekrkyl3g\"",
+  "etag": "\"9u54vgvgfml29\"",
   "hash": "828790fa528475e544eeea3c6c4cbb0c5dbe009a6ac96afef1037e74eac52887",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3634,7 +3652,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/kulupler": {
-  "etag": "\"r2c990m0tmlpe\"",
+  "etag": "\"n0xq7wcz3plo7\"",
   "hash": "4eb832eb3172d538b178ea9d3d7da096b8458cf9ad0d9990d976f499351e7073",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3835,7 +3853,7 @@
   }
  },
  "https://www.tsf.org.tr/takvim": {
-  "etag": "\"a5w4vi9z6u1an9\"",
+  "etag": "\"ki0rg948bb1aja\"",
   "hash": "aa4e83d13128f64d31c7ba5bd66e5e4bd34f4a2d062170885480a7a7d589b674",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
