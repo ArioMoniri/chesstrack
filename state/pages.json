@@ -1,6 +1,6 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"my8s2hokxa1tao\"",
+  "etag": "\"d5xh30bmna1tba\"",
   "hash": "8afe55111643cf9e98e2a417d89cb407aaa2a41e748c61b9b7ea59b91d9ff9fc",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -182,7 +182,7 @@
   }
  },
  "https://www.tsf.org.tr/belgeler": {
-  "etag": "\"15c7wuar3i0nag\"",
+  "etag": "\"15ypt87her1n9b\"",
   "hash": "8374cb781423ebb4d2b926e8a8236cc69087de06dccf26df34d66b12453e034e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -390,8 +390,8 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/100022": {
-  "etag": "\"1010e13iz2ujs4\"",
-  "hash": "9cd6894e9eae62bc14729f9a16ff68bd335fd499cb9cafe1c22b77d03af60cbb",
+  "etag": "\"el86bap3pgkei\"",
+  "hash": "75732af202991e1e19bf397237ef47c4c00446b04ea04e472eb08fe629ddea09",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -407,6 +407,58 @@
    "Ulusal",
    "2026 - 2027 Okul Sporları Grup Yarışmaları",
    "Tarih1–5 Nisan 2027",
+   "YerAdıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
+   "Etkinlik türüUlusal",
+   "Etkinliği takip et",
+   "Tarihleri takvimine ekle, organizasyon ve belgelerini incele.",
+   "Takvimime ekleOrganizasyonlarYönergeler ve belgeler",
+   "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
+   "Mürsel Uluç Mahallesi, 931. Cadde No:14",
+   "Çankaya / Ankara",
+   "+90 312 309 75 94",
+   "Federasyon",
+   "HakkımızdaYönetim Kuruluİl TemsilcilikleriİletişimHesap Numaraları",
+   "Kaynaklar",
+   "Belge MerkeziEtkinlik TakvimiEğitim ve YayınlarSıkça Sorulan SorularDopingle Mücadele",
+   "Bağlantılar",
+   "Gençlik ve Spor BakanlığıFIDEEuropean Chess UnionOnline İşlemlerTSF Market"
+  ],
+  "links": {
+   "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
+   "https://www.tsf.org.tr/belgeler": "Yönergeler ve belgeler",
+   "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
+   "https://www.tsf.org.tr/federasyon": "Hakkımızda",
+   "https://www.tsf.org.tr/federasyon/kisisel-verilerin-korunmasi-kanunu": "Kişisel Verilerin Korunması",
+   "https://www.tsf.org.tr/federasyon/tsf-hesap-numaralari": "Hesap Numaraları",
+   "https://www.tsf.org.tr/federasyon/yonetim-kurulu": "Yönetim Kurulu",
+   "https://www.tsf.org.tr/iletisim": "İletişim",
+   "https://www.tsf.org.tr/kaynaklar/dopingle-mucadele/anti-doping": "Dopingle Mücadele",
+   "https://www.tsf.org.tr/online-islemler": "Online İşlemler",
+   "https://www.tsf.org.tr/sss": "Sıkça Sorulan Sorular",
+   "https://www.tsf.org.tr/takvim": "Takvime dön",
+   "https://www.tsf.org.tr/temsilcilikler": "İl Temsilcilikleri",
+   "https://www.tsf.org.tr/turnuvalar": "Organizasyonlar"
+  }
+ },
+ "https://www.tsf.org.tr/etkinlik/100023": {
+  "etag": "\"15zjyd34rwrk9g\"",
+  "hash": "4bbd2611b00aa344bf2432ef19f6ed487457019615a5a19babebe50d0b5e2df8",
+  "lines": [
+   "İl TemsilcilikleriİletişimTSF Market",
+   "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
+   "Federasyon",
+   "Haberler",
+   "Turnuvalar ve Ligler",
+   "Eğitim ve Satranç",
+   "Kaynaklar",
+   "Online İşlemler",
+   "Ana SayfaEtkinlik Takvimi",
+   "Etkinlik Detayı",
+   "Takvime dön",
+   "Ulusal",
+   "2026 - 2027 Okul Sporları Final Yarışmaları",
+   "Tarih9–13 Mayıs 2027",
+   "YerKırıkkale",
    "Etkinlik türüUlusal",
    "Etkinliği takip et",
    "Tarihleri takvimine ekle, organizasyon ve belgelerini incele.",
@@ -597,7 +649,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1087": {
-  "etag": "\"p9lkrf4nf0nxz\"",
+  "etag": "\"lhc71ywrg5nxz\"",
   "hash": "89a153838e5fe176ca497cec95cbafed9d3420f95f23518776c6cc0d6586efa7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -654,7 +706,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1089": {
-  "etag": "\"yqto6r7ofvotg\"",
+  "etag": "\"111m5tgstmeou2\"",
   "hash": "4ead97e438d851615011ead983801d86764ea9c228eedb542be5c1d4e8ac370d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -714,7 +766,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1090": {
-  "etag": "\"14fd0j6kf88ou4\"",
+  "etag": "\"vo0tw3axocouq\"",
   "hash": "1ddcdbecc665bd05cf2be9e4e1c5f39b7550c107e53c8e5900b08b3657f4348e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -774,7 +826,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1091": {
-  "etag": "\"3vmjuty5ajw4\"",
+  "etag": "\"rhwgd0glenjwq\"",
   "hash": "ba171b24d204de8dbdd81f3ff1f06a53cdc239bc37ad204dd2c64876dd7a8a98",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -824,7 +876,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1092": {
-  "etag": "\"2yxscmktrzjuk\"",
+  "etag": "\"ji1be3ksgtjv6\"",
   "hash": "fd06f8f6861f7d35d42c3fb80cc5eac5819c62a230de418a2ae4e2e5c0bc9324",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -874,7 +926,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1096": {
-  "etag": "\"xgk5yo5gy9k8v\"",
+  "etag": "\"jk68sqglktk9h\"",
   "hash": "db77144dbaac195427cfb571b619f37f23a6a749a9ed430cee587109b1e7d488",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -976,7 +1028,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1099": {
-  "etag": "\"gn7gao270ojw5\"",
+  "etag": "\"9q892l5r2rjwr\"",
   "hash": "fe340100782b5e7318205b0e1667d5d249e884ef65aaca5aa7a17d3132ab3d61",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1026,7 +1078,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1102": {
-  "etag": "\"380m0fhf6wjt8\"",
+  "etag": "\"3kmfabhkkqjtu\"",
   "hash": "2524c73633cc2ad741a9b72d95a9889e3af9f1bf9b2a67c66bdcbe1b1445bbb7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1076,7 +1128,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1105": {
-  "etag": "\"iq86g2aom5jt6\"",
+  "etag": "\"r0zh3c6cmcjts\"",
   "hash": "bf5c6664a8b679589a76e33a10f7cefd1dd9222d5f70ec20c67c2b91c403ad0f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1126,7 +1178,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1106": {
-  "etag": "\"cxi6d52xjtjtg\"",
+  "etag": "\"rbrke07ypmju2\"",
   "hash": "8f093171c93c66209443b9dac8ad987690e20ec6e830d823cbe55158a5fff834",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1176,7 +1228,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1119": {
-  "etag": "\"hu165rva8on8n\"",
+  "etag": "\"y2bb6vy6xzn8n\"",
   "hash": "c7079b2c1ada9f47b309487f01da386602ad3e1ad3020abcd0a647bf76db3058",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1233,7 +1285,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1121": {
-  "etag": "\"tp8r5es3ftk9c\"",
+  "etag": "\"dpqu3fd5qwk9y\"",
   "hash": "2882bf91b610b403a4207615eea6d21352a95f7e3b95d60f3c508943fd2791d8",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1651,8 +1703,8 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi": {
-  "etag": "\"x8ojevl8mw1bab\"",
-  "hash": "ae8b66e35d95c25f48a63829e940f58b056bad981be9190cc7b3bbceb6aba18f",
+  "etag": "\"v5nld779sz1bek\"",
+  "hash": "f0673137e2887eedea04961744e471c137d197f05371e29e75aac7b3ab9ad50a",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -1703,7 +1755,7 @@
    "15–28 Mart 2027·Malta",
    "1NİS",
    "2026 - 2027 Okul Sporları Grup Yarışmaları",
-   "1–5 Nisan 2027",
+   "1–5 Nisan 2027·Adıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
    "21NİS",
    "2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası Türkiye Finali",
    "21–25 Nisan 2027",
@@ -1774,7 +1826,7 @@
    "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "https://www.tsf.org.tr/belgeler": "Belge Merkezi",
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
-   "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027",
+   "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027·Adıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
    "https://www.tsf.org.tr/etkinlik/100023": "9MAY2026 - 2027 Okul Sporları Final Yarışmaları9–13 Mayıs 2027·Kırıkkale",
    "https://www.tsf.org.tr/etkinlik/1087": "26ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası26–30 Aralık 2026·İstanbul",
    "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
@@ -3856,8 +3908,8 @@
   }
  },
  "https://www.tsf.org.tr/takvim": {
-  "etag": "\"x8ojevl8mw1bab\"",
-  "hash": "ae8b66e35d95c25f48a63829e940f58b056bad981be9190cc7b3bbceb6aba18f",
+  "etag": "\"v5nld779sz1bek\"",
+  "hash": "f0673137e2887eedea04961744e471c137d197f05371e29e75aac7b3ab9ad50a",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -3908,7 +3960,7 @@
    "15–28 Mart 2027·Malta",
    "1NİS",
    "2026 - 2027 Okul Sporları Grup Yarışmaları",
-   "1–5 Nisan 2027",
+   "1–5 Nisan 2027·Adıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
    "21NİS",
    "2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası Türkiye Finali",
    "21–25 Nisan 2027",
@@ -3979,7 +4031,7 @@
    "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "https://www.tsf.org.tr/belgeler": "Belge Merkezi",
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
-   "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027",
+   "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027·Adıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
    "https://www.tsf.org.tr/etkinlik/100023": "9MAY2026 - 2027 Okul Sporları Final Yarışmaları9–13 Mayıs 2027·Kırıkkale",
    "https://www.tsf.org.tr/etkinlik/1087": "26ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası26–30 Aralık 2026·İstanbul",
    "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
