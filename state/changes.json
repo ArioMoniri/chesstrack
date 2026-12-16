@@ -1,31 +1,6 @@
 [
  {
   "ai": null,
-  "hot": [],
-  "new_links": [
-   [
-    "https://www.tsf.org.tr/haber/satrancin-kapsayici-guecue-ile-ilerliyoruz",
-    "Satrancın Kapsayıcı Gücü ile İlerliyoruz"
-   ]
-  ],
-  "page": "Tüm İl Haberleri",
-  "snippet": "➖ 1164 haber\n➕ 1165 haber\n➕ Haber\n➕ 3 Aralık 2026\n➕ Satrancın Kapsayıcı Gücü ile İlerliyoruz\n➕ Haberi oku\n➖ Haber\n➖ 24 Kasım 2026\n➖ Öğretmenler Günü Kutlu Olsun!\n➖ Haberi oku",
-  "time": "2026-12-03T07:53:16+00:00",
-  "url": "https://www.tsf.org.tr/tum-il-haberleri"
- },
- {
-  "ai": null,
-  "hot": [
-   "kayıt"
-  ],
-  "new_links": [],
-  "page": "Haber Arşivi",
-  "snippet": "➖ 2026838 kayıt2025788 kayıt2024546 kayıt2023610 kayıt2022713 kayıt2021745 kayıt2020748 kayıt2019960 kayıt20181030 kayıt20171759 kayıt20161599 kayıt20151038 kayıt2014656 kayıt2013853 kayıt2012785 kayıt2011651 kayıt2010529 kayıt2009438 kayıt2008543 kayıt2007525 kayıt2006507 kayıt2005276 kayıt19931 kayıt19922 kayıt19541 kayıt\n➕ 2026839 kayıt2025788 kayıt2024546 kayıt2023610 kayıt2022713 kayıt2021745 kayıt2020748 kayıt2019960 kayıt20181030 kayıt20171759 kayıt20161599 kayıt20151038 kayıt2014656 kayıt2013853 kayıt2012785 kayıt2011651 kayıt2010529 kayıt2009438 kayıt2008543 kayıt2007525 kayıt2006507 kayıt2005276 kayıt19931 kayıt19922 kayıt19541 kayıt",
-  "time": "2026-12-03T07:53:15+00:00",
-  "url": "https://www.tsf.org.tr/haberler/arsiv"
- },
- {
-  "ai": null,
   "hot": [
    "antalya"
   ],
@@ -1323,5 +1298,33 @@
   "snippet": "➖ Uluslararası\n➖ 2026 Dünya Hızlı ve Yıldırım Satranç Şampiyonası\n➖ Tarih25–31 Aralık 2026\n➖ Yerİstanbul\n➖ Etkinlik türüUluslararası\n➕ Ulusal\n➕ 2026 - 2027 Okul Sporları Grup Yarışmaları\n➕ Tarih1–5 Nisan 2027\n➕ Etkinlik türüUlusal",
   "time": "2026-12-16T07:05:06+00:00",
   "url": "https://www.tsf.org.tr/etkinlik/100022"
+ },
+ {
+  "ai": null,
+  "hot": [],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/etkinlik/100022",
+    "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027"
+   ]
+  ],
+  "page": "Etkinlik Takvimi",
+  "snippet": "➖ 28 etkinlik2026 Etkinlik Takvimi\n➕ 29 etkinlik2026 Etkinlik Takvimi\n➕ 1NİS\n➕ 2026 - 2027 Okul Sporları Grup Yarışmaları\n➕ 1–5 Nisan 2027",
+  "time": "2026-12-16T07:05:56+00:00",
+  "url": "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi"
+ },
+ {
+  "ai": null,
+  "hot": [],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/etkinlik/100022",
+    "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027"
+   ]
+  ],
+  "page": "Takvim",
+  "snippet": "➖ 28 etkinlik2026 Etkinlik Takvimi\n➕ 29 etkinlik2026 Etkinlik Takvimi\n➕ 1NİS\n➕ 2026 - 2027 Okul Sporları Grup Yarışmaları\n➕ 1–5 Nisan 2027",
+  "time": "2026-12-16T07:05:56+00:00",
+  "url": "https://www.tsf.org.tr/takvim"
  }
 ]

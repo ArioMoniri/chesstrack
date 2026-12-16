@@ -182,7 +182,7 @@
   }
  },
  "https://www.tsf.org.tr/belgeler": {
-  "etag": "\"1n59vmjrsgn8p\"",
+  "etag": "\"15c7wuar3i0nag\"",
   "hash": "8374cb781423ebb4d2b926e8a8236cc69087de06dccf26df34d66b12453e034e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -440,7 +440,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1066": {
-  "etag": "\"2w4ksixe91kbn\"",
+  "etag": "\"zyhgh58d6okcu\"",
   "hash": "6b6be7a7f021b1fc139212d353d874d3f2697a3aaf15b97ae62e6243b0e12a68",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -491,7 +491,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1067": {
-  "etag": "\"iubt85dp9wkph\"",
+  "etag": "\"9mkapk1ym0kqo\"",
   "hash": "511dd3aecdb9907b7dd3193c0fd23d67fb801ee7a20277055dc193983090549d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -654,7 +654,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1089": {
-  "etag": "\"eax90odujpos9\"",
+  "etag": "\"111m5tgstmeou2\"",
   "hash": "4ead97e438d851615011ead983801d86764ea9c228eedb542be5c1d4e8ac370d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -714,7 +714,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1090": {
-  "etag": "\"17ovlz99zvzosx\"",
+  "etag": "\"vo0tw3axocouq\"",
   "hash": "1ddcdbecc665bd05cf2be9e4e1c5f39b7550c107e53c8e5900b08b3657f4348e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -774,7 +774,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1091": {
-  "etag": "\"126d8v7lfpajux\"",
+  "etag": "\"3vmjuty5ajw4\"",
   "hash": "ba171b24d204de8dbdd81f3ff1f06a53cdc239bc37ad204dd2c64876dd7a8a98",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -824,7 +824,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1092": {
-  "etag": "\"tkmp8z8dtyjtd\"",
+  "etag": "\"2yxscmktrzjuk\"",
   "hash": "fd06f8f6861f7d35d42c3fb80cc5eac5819c62a230de418a2ae4e2e5c0bc9324",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -874,7 +874,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1096": {
-  "etag": "\"10k34hled4nk7o\"",
+  "etag": "\"xgk5yo5gy9k8v\"",
   "hash": "db77144dbaac195427cfb571b619f37f23a6a749a9ed430cee587109b1e7d488",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1651,8 +1651,8 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi": {
-  "etag": "\"124pzw2q7b1abk\"",
-  "hash": "2b2730bfa3d42028a3a084f2069ca7abe9411d5c5f96c5fa888045801d25a4fc",
+  "etag": "\"mevvnjk5g01arq\"",
+  "hash": "1ce54e4abcfd4735cff728f26fd5dd0a19b5a99699530dc21c5c060a9ebf3cfe",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -1667,7 +1667,7 @@
    "Ulusal ve uluslararası turnuvalar, şampiyonalar ve ligler.",
    "YaklaşanTümüTamamlananTarihi açıklanacak",
    "Tüm aylarOcakŞubatMartNisanMayısHaziranTemmuzAğustosEylülEkimKasımAralıkTümüUlusalUluslararası",
-   "28 etkinlik2026 Etkinlik Takvimi",
+   "29 etkinlik2026 Etkinlik Takvimi",
    "16EYL",
    "2026 - 2027 TSF Sezon Başlangıç",
    "16 Eylül 2026 – 15 Eylül 2027",
@@ -1701,6 +1701,9 @@
    "15MAR",
    "2027 Avrupa Kadınlar Satranç Şampiyonası",
    "15–28 Mart 2027·Malta",
+   "1NİS",
+   "2026 - 2027 Okul Sporları Grup Yarışmaları",
+   "1–5 Nisan 2027",
    "21NİS",
    "2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası Türkiye Finali",
    "21–25 Nisan 2027",
@@ -1768,6 +1771,7 @@
    "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "https://www.tsf.org.tr/belgeler": "Belge Merkezi",
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
+   "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027",
    "https://www.tsf.org.tr/etkinlik/1087": "26ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası26–30 Aralık 2026·İstanbul",
    "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
    "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027·Antalya",
@@ -3848,8 +3852,8 @@
   }
  },
  "https://www.tsf.org.tr/takvim": {
-  "etag": "\"124pzw2q7b1abk\"",
-  "hash": "2b2730bfa3d42028a3a084f2069ca7abe9411d5c5f96c5fa888045801d25a4fc",
+  "etag": "\"mevvnjk5g01arq\"",
+  "hash": "1ce54e4abcfd4735cff728f26fd5dd0a19b5a99699530dc21c5c060a9ebf3cfe",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -3864,7 +3868,7 @@
    "Ulusal ve uluslararası turnuvalar, şampiyonalar ve ligler.",
    "YaklaşanTümüTamamlananTarihi açıklanacak",
    "Tüm aylarOcakŞubatMartNisanMayısHaziranTemmuzAğustosEylülEkimKasımAralıkTümüUlusalUluslararası",
-   "28 etkinlik2026 Etkinlik Takvimi",
+   "29 etkinlik2026 Etkinlik Takvimi",
    "16EYL",
    "2026 - 2027 TSF Sezon Başlangıç",
    "16 Eylül 2026 – 15 Eylül 2027",
@@ -3898,6 +3902,9 @@
    "15MAR",
    "2027 Avrupa Kadınlar Satranç Şampiyonası",
    "15–28 Mart 2027·Malta",
+   "1NİS",
+   "2026 - 2027 Okul Sporları Grup Yarışmaları",
+   "1–5 Nisan 2027",
    "21NİS",
    "2026 - 2027 Küçükler ve Yıldızlar Takım Şampiyonası Türkiye Finali",
    "21–25 Nisan 2027",
@@ -3965,6 +3972,7 @@
    "https://www.tsf.org.tr/": "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "https://www.tsf.org.tr/belgeler": "Belge Merkezi",
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
+   "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027",
    "https://www.tsf.org.tr/etkinlik/1087": "26ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası26–30 Aralık 2026·İstanbul",
    "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
    "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027·Antalya",
@@ -4365,7 +4373,7 @@
   }
  },
  "https://www.tsf.org.tr/turnuva-arsivi/arsiv-f2b638588ff3": {
-  "etag": "\"10hk5nfki7zfk9\"",
+  "etag": "\"z83nqj52shflg\"",
   "hash": "5bd7760ce969abf20c7432bc8a25f9c01050640c8ad7818ca462eb7da4c10c42",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
