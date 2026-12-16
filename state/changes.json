@@ -1,36 +1,6 @@
 [
  {
   "ai": null,
-  "hot": [
-   "antalya"
-  ],
-  "new_links": [
-   [
-    "https://www.tsf.org.tr/haber/cagla-yudum-sahin-wcm-oldu",
-    "Haberi oku"
-   ]
-  ],
-  "page": "Ana Sayfa",
-  "snippet": "➕ GÜNCEL HABER\n➕ Çağla Yudum Şahin WCM Oldu!\n➕ 3 Aralık 2026\n➕ Haberi oku\n➖ GÜNCEL HABER\n➖ Yeni sponsorluk anlaşması imzalandı\n➖ 27 Kasım 2026\n➖ Haberi oku\n➖ 1Satrancın Kapsayıcı Gücü ile İlerliyoruz\n➖ 22027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➖ 32026 Türkiye Satranç Şampiyonası Sporcu Listesi Belli Oldu\n➖ 4SPORCULARIMIZIN ÜNVANLARI ONAYLANDI!\n➖ 5Yeni sponsorluk anlaşması imzalandı\n➕ 1Çağla Yudum Şahin WCM Oldu!\n➕ 2Satrancın Kapsayıcı Gücü ile İlerliyoruz\n➕ 32027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek\n➕ 42026 Türkiye Satranç Şampiyonası Sporcu Listesi Belli Oldu\n➕ 5SPORCULARIMIZIN ÜNVANLARI ONAYLANDI!\n➕ Çağla Yudum Şahin WCM Oldu!\n➕ Haberi oku\n➕ Haber\n➕ 3 Aralık 2026\n➖ Haberi oku\n➖ Haber\n➖ 1 Aralık 2026\n➖ 2026 Türkiye Satranç Şampiyonası Sporcu Listesi Belli Oldu",
-  "time": "2026-12-03T09:35:25+00:00",
-  "url": "https://www.tsf.org.tr/"
- },
- {
-  "ai": null,
-  "hot": [],
-  "new_links": [
-   [
-    "https://www.tsf.org.tr/haber/cagla-yudum-sahin-wcm-oldu",
-    "Çağla Yudum Şahin WCM Oldu!"
-   ]
-  ],
-  "page": "Güncel Haberler",
-  "snippet": "➖ 1165 haber\n➕ 1166 haber\n➕ Haber\n➕ 3 Aralık 2026\n➕ Çağla Yudum Şahin WCM Oldu!\n➕ Haberi oku\n➖ Haber\n➖ 24 Kasım 2026\n➖ Salesforce FIDE Dünya Şampiyonası\n➖ Haberi oku",
-  "time": "2026-12-03T09:35:27+00:00",
-  "url": "https://www.tsf.org.tr/guncel-haberler"
- },
- {
-  "ai": null,
   "hot": [],
   "new_links": [
    [
@@ -1325,6 +1295,34 @@
   "page": "Takvim",
   "snippet": "➖ 28 etkinlik2026 Etkinlik Takvimi\n➕ 29 etkinlik2026 Etkinlik Takvimi\n➕ 1NİS\n➕ 2026 - 2027 Okul Sporları Grup Yarışmaları\n➕ 1–5 Nisan 2027",
   "time": "2026-12-16T07:05:56+00:00",
+  "url": "https://www.tsf.org.tr/takvim"
+ },
+ {
+  "ai": null,
+  "hot": [],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/etkinlik/100023",
+    "9MAY2026 - 2027 Okul Sporları Final Yarışmaları9–13 Mayıs 2027·Kırıkkale"
+   ]
+  ],
+  "page": "Etkinlik Takvimi",
+  "snippet": "➖ 29 etkinlik2026 Etkinlik Takvimi\n➕ 30 etkinlik2026 Etkinlik Takvimi\n➕ 9MAY\n➕ 2026 - 2027 Okul Sporları Final Yarışmaları\n➕ 9–13 Mayıs 2027·Kırıkkale",
+  "time": "2026-12-16T07:06:50+00:00",
+  "url": "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi"
+ },
+ {
+  "ai": null,
+  "hot": [],
+  "new_links": [
+   [
+    "https://www.tsf.org.tr/etkinlik/100023",
+    "9MAY2026 - 2027 Okul Sporları Final Yarışmaları9–13 Mayıs 2027·Kırıkkale"
+   ]
+  ],
+  "page": "Takvim",
+  "snippet": "➖ 29 etkinlik2026 Etkinlik Takvimi\n➕ 30 etkinlik2026 Etkinlik Takvimi\n➕ 9MAY\n➕ 2026 - 2027 Okul Sporları Final Yarışmaları\n➕ 9–13 Mayıs 2027·Kırıkkale",
+  "time": "2026-12-16T07:06:50+00:00",
   "url": "https://www.tsf.org.tr/takvim"
  }
 ]
