@@ -1,7 +1,7 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"s1bos5ibu91uux\"",
-  "hash": "7eb1488013c9061169a7f6077fbcd37d176f51994096736f0afd9042dfc456fd",
+  "etag": "\"wyp2wfmufz1utl\"",
+  "hash": "866512e12ada9706a24295be673b34f0eb4f23e37f5e3816f46cf46319b2a71b",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -56,9 +56,9 @@
    "16EYL",
    "2026 - 2027 TSF Sezon Başlangıç",
    "16 Eylül 2026 – 15 Eylül 2027",
-   "26ARA",
-   "2026 Dünya Hızlı Yıldırım Satranç Şampiyonası",
-   "26–30 Aralık 2026·İstanbul",
+   "5EKİ",
+   "Türkiye Küçükler, Yıldızlar İl Birincilikleri Başlangıç",
+   "5 Ekim 2026 – 4 Ocak 2027",
    "SATRANÇ DÜNYASINDAN",
    "Güncel Haberler",
    "Tüm haberler",
@@ -147,6 +147,7 @@
    "https://www.tsf.org.tr/duyurular?kurul=egitim-kurulu": "Antrenörlük",
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
    "https://www.tsf.org.tr/egitim/okulda-satranc": "SATRANÇ EĞİTİMİOkulda SatrançSatrançla tanış, yeni beceriler kazan. İlk hamleni birlikte atalım.Keşfetmeye başla",
+   "https://www.tsf.org.tr/etkinlik/100024": "5EKİTürkiye Küçükler, Yıldızlar İl Birincilikleri Başlangıç 5 Ekim 2026 – 4 Ocak 2027",
    "https://www.tsf.org.tr/etkinlik/1087": "Detaylar",
    "https://www.tsf.org.tr/etkinlik/1089": "Detaylar",
    "https://www.tsf.org.tr/etkinlik/1090": "Detaylar",
@@ -181,7 +182,7 @@
   }
  },
  "https://www.tsf.org.tr/belgeler": {
-  "etag": "\"80f1jfj8rhn8p\"",
+  "etag": "\"940k3vw4q2n9b\"",
   "hash": "8374cb781423ebb4d2b926e8a8236cc69087de06dccf26df34d66b12453e034e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -594,7 +595,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1087": {
-  "etag": "\"q1ag9tbcaonxd\"",
+  "etag": "\"6vcot5m5c0nxz\"",
   "hash": "89a153838e5fe176ca497cec95cbafed9d3420f95f23518776c6cc0d6586efa7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -651,7 +652,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1089": {
-  "etag": "\"qtozpqaqjmotg\"",
+  "etag": "\"s9muhac5rlou2\"",
   "hash": "4ead97e438d851615011ead983801d86764ea9c228eedb542be5c1d4e8ac370d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -711,7 +712,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1090": {
-  "etag": "\"s2lba72zp9ou4\"",
+  "etag": "\"28m1sxetseouq\"",
   "hash": "1ddcdbecc665bd05cf2be9e4e1c5f39b7550c107e53c8e5900b08b3657f4348e",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -771,7 +772,7 @@
   }
  },
  "https://www.tsf.org.tr/etkinlik/1091": {
-  "etag": "\"jxnf8fic8mjw4\"",
+  "etag": "\"14fb0mb92v3jwq\"",
   "hash": "ba171b24d204de8dbdd81f3ff1f06a53cdc239bc37ad204dd2c64876dd7a8a98",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1648,8 +1649,8 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/etkinlik-takvimi": {
-  "etag": "\"vcu5k4ougg1b4m\"",
-  "hash": "4a141b568fda507937ae39f88b550e5a68340bc31a041d35ee7c1d48acad9f0a",
+  "etag": "\"3u96gkwvk81bnk\"",
+  "hash": "fd36908acec453a63c09158c37cdc9bbbba2067f48cb3f788e440c6b61a5e03f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -1664,10 +1665,13 @@
    "Ulusal ve uluslararası turnuvalar, şampiyonalar ve ligler.",
    "YaklaşanTümüTamamlananTarihi açıklanacak",
    "Tüm aylarOcakŞubatMartNisanMayısHaziranTemmuzAğustosEylülEkimKasımAralıkTümüUlusalUluslararası",
-   "29 etkinlik2026 Etkinlik Takvimi",
+   "30 etkinlik2026 Etkinlik Takvimi",
    "16EYL",
    "2026 - 2027 TSF Sezon Başlangıç",
    "16 Eylül 2026 – 15 Eylül 2027",
+   "5EKİ",
+   "Türkiye Küçükler, Yıldızlar İl Birincilikleri Başlangıç",
+   "5 Ekim 2026 – 4 Ocak 2027",
    "26ARA",
    "2026 Dünya Hızlı Yıldırım Satranç Şampiyonası",
    "26–30 Aralık 2026·İstanbul",
@@ -1770,6 +1774,7 @@
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
    "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027·Adıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
    "https://www.tsf.org.tr/etkinlik/100023": "9MAY2026 - 2027 Okul Sporları Final Yarışmaları9–13 Mayıs 2027·Kırıkkale",
+   "https://www.tsf.org.tr/etkinlik/100024": "5EKİTürkiye Küçükler, Yıldızlar İl Birincilikleri Başlangıç 5 Ekim 2026 – 4 Ocak 2027",
    "https://www.tsf.org.tr/etkinlik/1087": "26ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası26–30 Aralık 2026·İstanbul",
    "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
    "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027·Antalya",
@@ -2128,7 +2133,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-cocuk-ve-yildizlar-satranc-ligi": {
-  "etag": "\"d1z0pt4ft0siq\"",
+  "etag": "\"gd3twgzvnwsiq\"",
   "hash": "f13c70480801554e764506e0022d82fc02008870b24a1cf3425c37406381f070",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2603,7 +2608,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-is-bankasi-super-satranc-ligi": {
-  "etag": "\"bnsjrdvuhrrte\"",
+  "etag": "\"3jseerbfcbrte\"",
   "hash": "383d017e9ef17dfc9efdc7c3741fa67814774cdae3206ec96bc4766e0560f862",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -2921,7 +2926,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-kulupler-satranc-sampiyonasi": {
-  "etag": "\"9d3ofm92aysb6\"",
+  "etag": "\"vj4zx6vyt7sb6\"",
   "hash": "12ceb896006f31eeb6db3985b44440f93d8637b26c7d1cc669cfb45350b5ac7d",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3222,7 +3227,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-satranc-birinci-ligi": {
-  "etag": "\"14pzd0akx62qeb\"",
+  "etag": "\"16yjcidadtdqeb\"",
   "hash": "39c3568c29194d1c16bf357c493ec612d6dba11aa93e8d1413665c7aba680f06",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3323,7 +3328,7 @@
   }
  },
  "https://www.tsf.org.tr/kaynaklar/sampiyonalar/turkiye-satranc-ikinci-ligi": {
-  "etag": "\"107m4pmdn4knva\"",
+  "etag": "\"74viaktssanva\"",
   "hash": "afefb220d2dc488dc7bdd670fb1929e7f4ae7e19babc80b62b95d0bafdfe0ea1",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3514,7 +3519,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/birincilig": {
-  "etag": "\"gjyqsfbkpsl3g\"",
+  "etag": "\"xi9vnsof07l29\"",
   "hash": "828790fa528475e544eeea3c6c4cbb0c5dbe009a6ac96afef1037e74eac52887",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3648,7 +3653,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/kulupler": {
-  "etag": "\"3y7dtqk7jjlpe\"",
+  "etag": "\"umzrrn27uulo7\"",
   "hash": "4eb832eb3172d538b178ea9d3d7da096b8458cf9ad0d9990d976f499351e7073",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3782,7 +3787,7 @@
   }
  },
  "https://www.tsf.org.tr/organizasyon/tky": {
-  "etag": "\"fdfgirbwsvlyo\"",
+  "etag": "\"8fozvzqh5blxh\"",
   "hash": "7eda27dec5d272244f3d648871dc561668915547e3da37840846b816117529ef",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -3849,8 +3854,8 @@
   }
  },
  "https://www.tsf.org.tr/takvim": {
-  "etag": "\"vcu5k4ougg1b4m\"",
-  "hash": "4a141b568fda507937ae39f88b550e5a68340bc31a041d35ee7c1d48acad9f0a",
+  "etag": "\"3u96gkwvk81bnk\"",
+  "hash": "fd36908acec453a63c09158c37cdc9bbbba2067f48cb3f788e440c6b61a5e03f",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -3865,10 +3870,13 @@
    "Ulusal ve uluslararası turnuvalar, şampiyonalar ve ligler.",
    "YaklaşanTümüTamamlananTarihi açıklanacak",
    "Tüm aylarOcakŞubatMartNisanMayısHaziranTemmuzAğustosEylülEkimKasımAralıkTümüUlusalUluslararası",
-   "29 etkinlik2026 Etkinlik Takvimi",
+   "30 etkinlik2026 Etkinlik Takvimi",
    "16EYL",
    "2026 - 2027 TSF Sezon Başlangıç",
    "16 Eylül 2026 – 15 Eylül 2027",
+   "5EKİ",
+   "Türkiye Küçükler, Yıldızlar İl Birincilikleri Başlangıç",
+   "5 Ekim 2026 – 4 Ocak 2027",
    "26ARA",
    "2026 Dünya Hızlı Yıldırım Satranç Şampiyonası",
    "26–30 Aralık 2026·İstanbul",
@@ -3971,6 +3979,7 @@
    "https://www.tsf.org.tr/egitim": "Eğitim ve Yayınlar",
    "https://www.tsf.org.tr/etkinlik/100022": "1NİS2026 - 2027 Okul Sporları Grup Yarışmaları1–5 Nisan 2027·Adıyaman, Bitlis, Karaman, Kırklareli, Manisa, Nevşehir, Ordu, Zonguldak",
    "https://www.tsf.org.tr/etkinlik/100023": "9MAY2026 - 2027 Okul Sporları Final Yarışmaları9–13 Mayıs 2027·Kırıkkale",
+   "https://www.tsf.org.tr/etkinlik/100024": "5EKİTürkiye Küçükler, Yıldızlar İl Birincilikleri Başlangıç 5 Ekim 2026 – 4 Ocak 2027",
    "https://www.tsf.org.tr/etkinlik/1087": "26ARA2026 Dünya Hızlı Yıldırım Satranç Şampiyonası26–30 Aralık 2026·İstanbul",
    "https://www.tsf.org.tr/etkinlik/1089": "23OCA2026 - 2027 Türkiye Küçükler Satranç Şampiyonası23–30 Ocak 2027·Antalya",
    "https://www.tsf.org.tr/etkinlik/1090": "23OCA2026 - 2027 Türkiye Yıldızlar Satranç Şampiyonası23–30 Ocak 2027·Antalya",
@@ -4370,7 +4379,7 @@
   }
  },
  "https://www.tsf.org.tr/turnuva-arsivi/arsiv-f2b638588ff3": {
-  "etag": "\"yddky51fzbfk9\"",
+  "etag": "\"6a4l7yxcsiflg\"",
   "hash": "5bd7760ce969abf20c7432bc8a25f9c01050640c8ad7818ca462eb7da4c10c42",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
