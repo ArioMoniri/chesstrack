@@ -1,7 +1,7 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"13wccniy6e1vo0\"",
-  "hash": "f78017e67b0562fb0e4cd08529429fd052b2af1dedca28a431070380c981f892",
+  "etag": "\"10z1tl46bck1vft\"",
+  "hash": "5f0107f8264917635ed8c49d01f3364bed40b9d7f6e81d58cd6ba61e38a6dfc1",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -16,7 +16,7 @@
    "2 Aralık 2026",
    "Haberi oku",
    "GÜNCEL HABER",
-   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "29 Aralık 2026",
    "Haberi oku",
    "GÜNCEL HABER",
@@ -32,7 +32,7 @@
    "26 Aralık 2026",
    "Haberi oku",
    "12027 Türkiye Küçükler ve Yıldızlar Satranç Şampiyonası Antalya'da düzenlenecek",
-   "2FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "2FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "3FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası’nda İkinci Gün Tamamlandı",
    "4Dünya Hızlı Satranç Şampiyonası’nda İlk Gün Tamamlandı",
    "5FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası’nın açılış töreni gerçekleştirildi",
@@ -64,7 +64,7 @@
    "Tüm haberler",
    "Haber",
    "29 Aralık 2026",
-   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "Haberi oku",
    "Haber",
    "27 Aralık 2026",
@@ -164,7 +164,7 @@
    "https://www.tsf.org.tr/haber/article-15": "DuyuruMilli Takım Belirleme Kriterleri Talimatı Yayımlandı",
    "https://www.tsf.org.tr/haber/duenya-hizli-satranc-sampiyonasi-nda-ikinci-guen-tamamlandi": "Haberi oku",
    "https://www.tsf.org.tr/haber/duenya-hizli-satranc-sampiyonasi-nda-ilk-guen-tamamlandi": "Haberi oku",
-   "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nda-ikinci-guen-acilis-hamleleri-yapildi": "Haberi oku",
+   "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nda-uecuencue-guen-acilis-hamleleri-yapildi": "Haberi oku",
    "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nin-acilis-toereni-gerceklestirildi": "Haberi oku",
    "https://www.tsf.org.tr/haber/vefat-ve-bassagligi": "DuyuruVefat ve Başsağlığı",
    "https://www.tsf.org.tr/haberler": "Tüm haberler",
@@ -285,7 +285,7 @@
   }
  },
  "https://www.tsf.org.tr/duyurular": {
-  "etag": "\"1262wjwpphw3636\"",
+  "etag": "\"1881vrb8tst362f\"",
   "hash": "06ed7f7ac9192a9b990c8df7b5e9e0f8980171947776629612c743d9cbde9488",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1484,8 +1484,8 @@
   }
  },
  "https://www.tsf.org.tr/guncel-haberler": {
-  "etag": "\"49v0l7jkom9ea3\"",
-  "hash": "c5caeeac0666fec67825be43ae44325c840616f853f553039c19cae164172a56",
+  "etag": "\"kcws7fgv6w9eaf\"",
+  "hash": "1383272a2d567c89f3aa6e06d7e25dfb525f518b115c471a5bc4357e1b3c21c9",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -1506,7 +1506,7 @@
    "Haberi oku",
    "Haber",
    "29 Aralık 2026",
-   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "Haberi oku",
    "Haber",
    "27 Aralık 2026",
@@ -1564,7 +1564,7 @@
    "https://www.tsf.org.tr/haber/antrenoer-vize-islemlerinde-dijital-doenem": "Antrenör Vize İşlemlerinde Dijital Dönem!",
    "https://www.tsf.org.tr/haber/duenya-hizli-satranc-sampiyonasi-nda-ikinci-guen-tamamlandi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası’nda İkinci Gün Tamamlandı",
    "https://www.tsf.org.tr/haber/duenya-hizli-satranc-sampiyonasi-nda-ilk-guen-tamamlandi": "Dünya Hızlı Satranç Şampiyonası’nda İlk Gün Tamamlandı",
-   "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nda-ikinci-guen-acilis-hamleleri-yapildi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nda-uecuencue-guen-acilis-hamleleri-yapildi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nin-acilis-toereni-gerceklestirildi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası’nın açılış töreni gerçekleştirildi",
    "https://www.tsf.org.tr/haber/tuerk-satrancinda-yeni-doenem-gm-r-b-ramesh-a-milli-takim-antrenoerue": "Türk Satrancında Yeni Dönem: GM R. B. Ramesh A Millî Takım Antrenörü",
    "https://www.tsf.org.tr/haberler/arsiv": "Haber arşivi",
@@ -4019,8 +4019,8 @@
   }
  },
  "https://www.tsf.org.tr/tum-il-haberleri": {
-  "etag": "\"49v0l7jkom9ea3\"",
-  "hash": "c5caeeac0666fec67825be43ae44325c840616f853f553039c19cae164172a56",
+  "etag": "\"kcws7fgv6w9eaf\"",
+  "hash": "1383272a2d567c89f3aa6e06d7e25dfb525f518b115c471a5bc4357e1b3c21c9",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -4041,7 +4041,7 @@
    "Haberi oku",
    "Haber",
    "29 Aralık 2026",
-   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "Haberi oku",
    "Haber",
    "27 Aralık 2026",
@@ -4099,7 +4099,7 @@
    "https://www.tsf.org.tr/haber/antrenoer-vize-islemlerinde-dijital-doenem": "Antrenör Vize İşlemlerinde Dijital Dönem!",
    "https://www.tsf.org.tr/haber/duenya-hizli-satranc-sampiyonasi-nda-ikinci-guen-tamamlandi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası’nda İkinci Gün Tamamlandı",
    "https://www.tsf.org.tr/haber/duenya-hizli-satranc-sampiyonasi-nda-ilk-guen-tamamlandi": "Dünya Hızlı Satranç Şampiyonası’nda İlk Gün Tamamlandı",
-   "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nda-ikinci-guen-acilis-hamleleri-yapildi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda İkinci Gün Açılış Hamleleri Yapıldı",
+   "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nda-uecuencue-guen-acilis-hamleleri-yapildi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nda Üçüncü Gün Açılış Hamleleri Yapıldı",
    "https://www.tsf.org.tr/haber/fide-duenya-hizli-ve-yildirim-satranc-sampiyonasi-nin-acilis-toereni-gerceklestirildi": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası’nın açılış töreni gerçekleştirildi",
    "https://www.tsf.org.tr/haber/tuerk-satrancinda-yeni-doenem-gm-r-b-ramesh-a-milli-takim-antrenoerue": "Türk Satrancında Yeni Dönem: GM R. B. Ramesh A Millî Takım Antrenörü",
    "https://www.tsf.org.tr/haberler/arsiv": "Haber arşivi",
