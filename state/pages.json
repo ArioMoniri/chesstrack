@@ -1,7 +1,7 @@
 {
  "https://www.tsf.org.tr/": {
-  "etag": "\"15ytmmwx8cu1usv\"",
-  "hash": "ee50603dfe2a6d916adc20cc28f4b086d247d458b8b62aab9cd4201445f405a9",
+  "etag": "\"ppglawiqt91uor\"",
+  "hash": "6cd65f9b2426da808ab1987903cd9b8a0b16ee6c47ea07dc3e2335e2678f76cc",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -79,11 +79,11 @@
    "Başvurular, lisans işlemleri ve federasyondan güncel bilgilendirmeler.",
    "Tüm duyurular",
    "Duyuru",
+   "Vefat ve Başsağlığı",
+   "Duyuru",
    "Milli Takım Belirleme Kriterleri Talimatı Yayımlandı",
    "Duyuru",
    "Vefat ve Başsağlığı",
-   "Duyuru",
-   "Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi",
    "HAMLE HAMLE SATRANÇ",
    "Canlı İzleme",
    "Lichess’te aç",
@@ -165,8 +165,8 @@
    "https://www.tsf.org.tr/haber/antrenoer-vize-islemlerinde-dijital-doenem": "Haberi oku",
    "https://www.tsf.org.tr/haber/article-14": "DuyuruVefat ve Başsağlığı",
    "https://www.tsf.org.tr/haber/article-15": "DuyuruMilli Takım Belirleme Kriterleri Talimatı Yayımlandı",
-   "https://www.tsf.org.tr/haber/erisilebilir-satranc-rehberi-yayimlandi": "DuyuruErişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi",
    "https://www.tsf.org.tr/haber/tuerk-satrancinda-yeni-doenem-gm-r-b-ramesh-a-milli-takim-antrenoerue": "Haberi oku",
+   "https://www.tsf.org.tr/haber/vefat-ve-bassagligi": "DuyuruVefat ve Başsağlığı",
    "https://www.tsf.org.tr/haberler": "Tüm haberler",
    "https://www.tsf.org.tr/iletisim": "İletişim",
    "https://www.tsf.org.tr/kaynaklar/dopingle-mucadele/anti-doping": "Dopingle Mücadele",
@@ -285,8 +285,8 @@
   }
  },
  "https://www.tsf.org.tr/duyurular": {
-  "etag": "\"zqrzgvjd1735xi\"",
-  "hash": "55167b689f93ae95ad23c3bb14c76c2a7612b071fe9b31d784a5776acef54a34",
+  "etag": "\"f5swbf82ns3609\"",
+  "hash": "06ed7f7ac9192a9b990c8df7b5e9e0f8980171947776629612c743d9cbde9488",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -300,7 +300,9 @@
    "Duyurular",
    "Federasyondan ve kurullardan güncel bilgilendirmeler ve resmi duyurular.",
    "FederasyonEğitim KuruluMerkez Hakem KuruluTeşkilat ve İl Temsilcilikleri",
-   "TümüDuyuruLisans İşlemleriSporcularMilli TakımlarKulüplerDopingle MücadeleHakemlikFederasyonAntrenörlük31 duyuru",
+   "TümüDuyuruLisans İşlemleriSporcularMilli TakımlarKulüplerDopingle MücadeleHakemlikFederasyonAntrenörlük32 duyuru",
+   "Duyuru · 29 Aralık 2026",
+   "Vefat ve Başsağlığı",
    "Duyuru · 15 Aralık 2026",
    "Milli Takım Belirleme Kriterleri Talimatı Yayımlandı",
    "Duyuru · 8 Aralık 2026",
@@ -339,8 +341,6 @@
    "Antrenör Eğitimi Yönetmeliği",
    "Federasyon · 30 Aralık 2019",
    "Şampiyonlara \"Sözleşmeli Personel\" Müjdesi",
-   "Dopingle Mücadele · 22 Ekim 2019",
-   "WADA 2022 Yılı Yasaklılar Listesi",
    "Daha fazla duyuru göster",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "Mürsel Uluç Mahallesi, 931. Cadde No:14",
@@ -361,7 +361,6 @@
    "https://www.tsf.org.tr/federasyon/kisisel-verilerin-korunmasi-kanunu": "Kişisel Verilerin Korunması",
    "https://www.tsf.org.tr/federasyon/tsf-hesap-numaralari": "Hesap Numaraları",
    "https://www.tsf.org.tr/federasyon/yonetim-kurulu": "Yönetim Kurulu",
-   "https://www.tsf.org.tr/haber/14232": "Dopingle Mücadele · 22 Ekim 2019WADA 2022 Yılı Yasaklılar Listesi",
    "https://www.tsf.org.tr/haber/14426": "Federasyon · 30 Aralık 2019Şampiyonlara \"Sözleşmeli Personel\" Müjdesi",
    "https://www.tsf.org.tr/haber/14427": "Antrenörlük · 30 Aralık 2019Antrenör Eğitimi Yönetmeliği",
    "https://www.tsf.org.tr/haber/15167": "Dopingle Mücadele · 23 Aralık 2020Anti Doping",
@@ -381,6 +380,7 @@
    "https://www.tsf.org.tr/haber/article-15": "Duyuru · 15 Aralık 2026Milli Takım Belirleme Kriterleri Talimatı Yayımlandı",
    "https://www.tsf.org.tr/haber/erisilebilir-satranc-rehberi-yayimlandi": "Duyuru · 3 Aralık 2026Erişilebilir Satranç Rehberi ve Erişilebilirlik Kontrol Listesi",
    "https://www.tsf.org.tr/haber/resmi-konaklama-coezuem-ortagi-nin-belirlenmesi-suerecine-iliskin-bilgilendirme": "Duyuru · 2 Aralık 2026Resmî Konaklama Çözüm Ortağı'nın belirlenmesi sürecine ilişkin bilgilendirme",
+   "https://www.tsf.org.tr/haber/vefat-ve-bassagligi": "Duyuru · 29 Aralık 2026Vefat ve Başsağlığı",
    "https://www.tsf.org.tr/iletisim": "İletişim",
    "https://www.tsf.org.tr/kaynaklar/dopingle-mucadele/anti-doping": "Dopingle Mücadele",
    "https://www.tsf.org.tr/online-islemler": "Online İşlemler",
@@ -1484,7 +1484,7 @@
   }
  },
  "https://www.tsf.org.tr/guncel-haberler": {
-  "etag": "\"13l748ja3o59cmj\"",
+  "etag": "\"l9u1blg8cd9co1\"",
   "hash": "5b4ce0bd439e82ca35f10a69ddf53e93bd42cd4ca097067c7a1b190f49a732d7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
@@ -1577,8 +1577,8 @@
   }
  },
  "https://www.tsf.org.tr/haberler/arsiv": {
-  "etag": "\"11811lqh7iqqm\"",
-  "hash": "1de4cac98fc3702d6c2c5ed4af8987886af22c13e8817d27bfdf7e8f1be34055",
+  "etag": "\"sqxbhlusy4qqm\"",
+  "hash": "51057f5d0dc2f11fee8a4bc7d114cf1ac60a6e308c7654609f7b7fa635cbf0d2",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
@@ -1592,7 +1592,7 @@
    "Haber Arşivi",
    "Federasyonun yayımladığı tüm haber, il haberi ve duyurular, yıllara göre.",
    "Güncel haberlere dön",
-   "2026872 kayıt2025788 kayıt2024546 kayıt2023610 kayıt2022713 kayıt2021745 kayıt2020748 kayıt2019960 kayıt20181030 kayıt20171759 kayıt20161599 kayıt20151038 kayıt2014656 kayıt2013853 kayıt2012785 kayıt2011651 kayıt2010529 kayıt2009438 kayıt2008543 kayıt2007525 kayıt2006507 kayıt2005276 kayıt19931 kayıt19922 kayıt19541 kayıt",
+   "2026873 kayıt2025788 kayıt2024546 kayıt2023610 kayıt2022713 kayıt2021745 kayıt2020748 kayıt2019960 kayıt20181030 kayıt20171759 kayıt20161599 kayıt20151038 kayıt2014656 kayıt2013853 kayıt2012785 kayıt2011651 kayıt2010529 kayıt2009438 kayıt2008543 kayıt2007525 kayıt2006507 kayıt2005276 kayıt19931 kayıt19922 kayıt19541 kayıt",
    "TÜRKİYE SATRANÇ FEDERASYONUTURKISH CHESS FEDERATION",
    "Mürsel Uluç Mahallesi, 931. Cadde No:14",
    "Çankaya / Ankara",
@@ -1637,7 +1637,7 @@
    "https://www.tsf.org.tr/haberler/arsiv/2023": "2023610 kayıt",
    "https://www.tsf.org.tr/haberler/arsiv/2024": "2024546 kayıt",
    "https://www.tsf.org.tr/haberler/arsiv/2025": "2025788 kayıt",
-   "https://www.tsf.org.tr/haberler/arsiv/2026": "2026872 kayıt",
+   "https://www.tsf.org.tr/haberler/arsiv/2026": "2026873 kayıt",
    "https://www.tsf.org.tr/iletisim": "İletişim",
    "https://www.tsf.org.tr/kaynaklar/dopingle-mucadele/anti-doping": "Dopingle Mücadele",
    "https://www.tsf.org.tr/online-islemler": "Online İşlemler",
@@ -4019,7 +4019,7 @@
   }
  },
  "https://www.tsf.org.tr/tum-il-haberleri": {
-  "etag": "\"13l748ja3o59cmj\"",
+  "etag": "\"l9u1blg8cd9co1\"",
   "hash": "5b4ce0bd439e82ca35f10a69ddf53e93bd42cd4ca097067c7a1b190f49a732d7",
   "lines": [
    "İl TemsilcilikleriİletişimTSF Market",
